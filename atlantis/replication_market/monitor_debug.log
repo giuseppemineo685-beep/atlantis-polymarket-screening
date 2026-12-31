@@ -1,26 +1,21 @@
-=== 2026-12-31 10:32:16 UTC ===
+=== 2026-12-31 13:47:32 UTC ===
 sol/usd: 649 trades, 0 con precio chainlink
 btc/usd: 9011 trades, 8531 con precio chainlink
 xrp/usd: 277 trades, 0 con precio chainlink
 eth/usd: 180 trades, 0 con precio chainlink
 --- reconexiones del websocket de precio ---
-4
+1
 --- errores del websocket de precio (ultimos 10) ---
-[06:34:25] price ws error, reconnecting in 5s: no close frame received or sent
-[07:06:47] price ws error, reconnecting in 5s: no close frame received or sent
 --- ultimas 15 lineas del monitor ---
-[10:30:19] trade poll error: HTTP Error 410: Gone
-[10:30:27] trade poll error: HTTP Error 410: Gone
-[10:30:35] trade poll error: HTTP Error 410: Gone
-[10:30:43] trade poll error: HTTP Error 410: Gone
-[10:30:51] trade poll error: HTTP Error 410: Gone
-[10:30:59] trade poll error: HTTP Error 410: Gone
-[10:31:07] trade poll error: HTTP Error 410: Gone
-[10:31:15] trade poll error: HTTP Error 410: Gone
-[10:31:23] trade poll error: HTTP Error 410: Gone
-[10:31:31] trade poll error: HTTP Error 410: Gone
-[10:31:39] trade poll error: HTTP Error 410: Gone
-[10:31:47] trade poll error: HTTP Error 410: Gone
-[10:31:55] trade poll error: HTTP Error 410: Gone
-[10:32:03] trade poll error: HTTP Error 410: Gone
-[10:32:11] trade poll error: HTTP Error 410: Gone
+[13:46:32] seeded 10117 already-logged trade keys from /home/runner/work/atlantis-polymarket-screening/atlantis-polymarket-screening/atlantis/replication_market/bonereaper_monitor.jsonl
+[13:46:32] trade poller: starting
+[13:46:32] resolution backfill: starting
+[13:46:32] trade poll error: HTTP Error 410: Gone
+[13:46:32] price ws: connected & subscribed to ['btc/usd', 'sol/usd', 'xrp/usd', 'eth/usd']
+[13:46:40] trade poll error: HTTP Error 410: Gone
+[13:46:48] trade poll error: HTTP Error 410: Gone
+[13:46:56] trade poll error: HTTP Error 410: Gone
+[13:47:04] trade poll error: HTTP Error 410: Gone
+[13:47:12] trade poll error: HTTP Error 410: Gone
+[13:47:20] trade poll error: HTTP Error 410: Gone
+[13:47:28] trade poll error: HTTP Error 410: Gone
